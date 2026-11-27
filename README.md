@@ -1,3 +1,14 @@
+# BG Fork
+To run the kiosk to a local site, run:
+```bash
+adb shell am start -n com.wesbos.homehq/.MainActivity --es url http://bgjelly:9292
+```
+
+And to show the button
+```bash
+adb shell am start -n com.wesbos.homehq/.MainActivity --ez menu_button true
+```
+
 # Taking over Android photo frames
 
 Turn a cheap Android photo frame into a family dashboard: unlock it, root it, replace the vendor app, and run your own web page full screen.

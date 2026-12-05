@@ -2,6 +2,7 @@
 To run the kiosk to a local site, run:
 ```bash
 adb shell am start -n com.wesbos.homehq/.MainActivity --es url http://bgjelly:9292
+# NOTE: Intentionally using local address
 ```
 
 And to show the button
